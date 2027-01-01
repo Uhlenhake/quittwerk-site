@@ -60,3 +60,11 @@ footer.site a { color: var(--muted); }
 .sources li { margin: 0 0 6px; }
 .prose .lead { font-size: 1.15rem; color: var(--muted); margin: 0 0 22px; }
 .prose .pill { margin-bottom: 8px; }
+
+.app-screens h2 { text-align: center; }
+.screens-note { text-align: center; color: var(--muted); margin: 0; }
+.screens { display: grid; gap: 24px; margin-top: 28px; }
+.screens figure { margin: 0; max-width: 420px; width: 100%; justify-self: center; }
+.screens img { display: block; width: 100%; height: auto; border: 1px solid var(--border); border-radius: 18px; }
+.screens figcaption { text-align: center; font-weight: 700; margin-top: 12px; }
+@media (min-width: 760px) { .screens { grid-template-columns: repeat(3, 1fr); gap: 18px; } }
